@@ -61,7 +61,7 @@ If you're interested in decentralized infrastructure, Ethereum scalability, or a
 
 - 📬 [Subscribe for updates](https://arkiv.network)  
 - 💬 [Join the Discord](http://discord.gg/arkiv)
-- 🧵 [Follow us on Twitter](https://twitter.com/data_autonomy)  
+- 🧵 [Follow us on X](https://x.com/arkivnetwork)  
 - 💼 [Explore Careers](https://golem.network/careers)
 
 ---

@@ -14,31 +14,6 @@ Built as an open, trustless, permissionless, and serverless platform, Arkiv is d
 
 ---
 
-## 🚀 Proof of Concept is Live
-
-You can now explore the possibilities of Arkiv.  
-We've shipped our first working PoC — it’s minimal, open, and ready to be hacked on.
-
-### 🛠️ Get Started with the CLI
-
-👉 **[golembase-cli](https://github.com/Arkiv-Network/golembase-op-geth/tree/main/cmd/golembase)**  
-The CLI connects to our public test PoC endpoint — no local setup needed. Just install and start experimenting.
-
-### 🐳 Prefer Local Development?
-
-Spin it up in minutes with Docker:  
-**[Docker Compose Setup](https://github.com/Arkiv-Network/golembase-op-geth/blob/main/RUN_LOCALLY.md)**
-
-Once it's running, use the local CLI tool like this:
-
-```bash
-go run ./cmd/golembase [command from the CLI docs above]
-```
-
-In this setup, the CLI will connect to your locally running services — perfect for development and debugging.
-
----
-
 ## 📘 Wish to learn more?
 
 Arkiv introduces a novel architectural model for decentralized data infrastructure — designed to be modular, Ethereum-native, and accessible across both Web2 and Web3.
